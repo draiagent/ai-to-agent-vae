@@ -1,10 +1,10 @@
-# AI to Agent｜VAE 視覺化代理工程
+# AI to Agent｜VAE 視覺代理工程（Visual Agent Engineering）
 
 用八張知識圖卡，從「請了數位員工，為什麼最後還是我做？」出發，練習交接、分工、執行與驗收。
 
 ![數位員工問題清單](<assets/cards/01-數位員工問題清單.png>)
 
-![回到痛點，驗收改善](<assets/cards/08-回到痛點，驗收改善.png>)
+[學方法](https://github.com/draiagent/ai-to-agent-vae) → [設計流程](https://github.com/draiagent/ai-to-agent-vae-framework) → [看實作](https://github.com/draiagent/ai-to-agent-life-game) → [核對五天實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)
 
 ## 從一項重複工作開始
 
@@ -27,13 +27,27 @@
 - [07-VAC任務圖卡：問題解決八步驟](<assets/cards/07-VAC任務圖卡：問題解決八步驟.png>)
 - [08-回到痛點，驗收改善](<assets/cards/08-回到痛點，驗收改善.png>)
 
-VAE 教學方法論：
+## 怎麼知道 Agent 真的幫上忙？
 
-AI 負責語意理解與智能決策，程式負責確定性的格式組合與規則驗收，人類負責最終品質判斷。
+以人生遊戲 AI 教練為例。使用者擔心上次活動人少，這次又會重演。教練選對了第 1 章，卻要他確認「這次人數會不會一樣」。活動還沒開始，他怎麼知道？
+
+使用者反問「為何要一樣？」團隊回到技能定義，把行動改為查證兩次活動的差異。隔天重測，教練引導使用者查證宣傳管道。把它寫成一句能直接問的話，例如「這次比上次多在哪些社群發布活動消息？」
+
+| 驗收層次 | 五天實測看到什麼 | 換成週報怎麼驗收 |
+|---|---|---|
+| 判斷是否正確 | 15/15 選對章，含追問後選章 | 是否選對部門和週期？ |
+| 任務是否做到位 | 13/15 完全符合技能規格 | 每個差異數字能否追溯到來源？ |
+| 使用者有沒有採取行動 | 受測者表示願意做，完成率待追蹤 | 主管是否依週報指派下一步？ |
+
+[五天實測原始紀錄](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)來自單一帳號。教學時，請學員各帶一句測試集以外的真實困擾，再問「哪個條件一改，Agent 就應該換個做法？」
+
+AI 判讀語意，程式檢查規則，人決定成果是否有用。把失敗案例留下來，修正後用原題和另一種說法各測一次。
+
+![回到痛點，驗收改善](<assets/cards/08-回到痛點，驗收改善.png>)
 
 ## 版本與發布
 
-目前版本為 **v0.1.0** 教學初版。請見 [版本紀錄](CHANGELOG.md)、[貢獻指南](CONTRIBUTING.md)與[發布設定](docs/github-release.md)。後續可由實作回饋補充其他交接案例。
+教材初版為 **v0.1.0**。請見 [版本紀錄](CHANGELOG.md)、[貢獻指南](CONTRIBUTING.md)與[發布設定](docs/github-release.md)。後續可由實作回饋補充其他交接案例。
 
 本專案保留所有權利，詳見 [LICENSE](LICENSE)；Logo 與人物肖像不開放再利用。
 
